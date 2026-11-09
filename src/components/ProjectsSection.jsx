@@ -13,12 +13,14 @@ export default function ProjectsSection({ t, arabic }) {
       </div>
       <div className="project-grid">
         {projects.map((project, index) => (
-          <ProjectCard
-            key={`${project.title}-${index}`}
-            project={project}
-            index={index}
-            arabic={arabic}
-          />
+          <dev data-aos="fade-up-right">
+            <ProjectCard
+              key={`${project.title}-${index}`}
+              project={project}
+              index={index}
+              arabic={arabic}
+            />
+          </dev>
         ))}
       </div>
     </section>

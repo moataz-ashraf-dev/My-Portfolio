@@ -8,6 +8,7 @@ export default function ProjectCard({ project, index, arabic }) {
   const isLive = /^https?:\/\//i.test(project.url);
   const projectArt = (
     <div
+      // data-aos="fade-up-right"
       className={`project-art${project.image || isLive ? " project-art--media" : ""}`}
     >
       {project.image ? (
@@ -45,7 +46,7 @@ export default function ProjectCard({ project, index, arabic }) {
       data-aos-delay={index * 100}
       className={`project-card project-card-hover project-card-${index + 1}`}
     >
-      <div data-aos="fade-up-right" className="project-card-content">
+      <div className="project-card-content">
         {isLive ? (
           <a
             className="project-art-link"
