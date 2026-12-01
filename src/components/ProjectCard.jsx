@@ -31,7 +31,6 @@ export default function ProjectCard({ project, index, arabic }) {
       {project.image || isLive ? (
         <span className="project-art-overlay" aria-hidden="true" />
       ) : null}
-      <span className="art-mark">0{index + 1} / CASE STUDY</span>
       {isLive ? <span className="project-live-badge">LIVE PREVIEW</span> : null}
       <span className="art-label">{title}</span>
       {!project.image && !isLive ? (
