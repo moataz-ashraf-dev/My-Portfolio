@@ -294,7 +294,6 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--accent-strong);
 .project-art-overlay { position: absolute; z-index: 1; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(14, 23, 31, .08), transparent 38%, rgba(14, 23, 31, .72)); }
 .project-art--media::before, .project-art--media::after { display: none; }
 .project-art--media .art-label { position: absolute; z-index: 2; inset-inline-start: 16px; bottom: 15px; max-width: 76%; color: #fff !important; text-align: start; text-shadow: 0 1px 10px rgba(0,0,0,.35); }
-.project-art--media .art-mark { color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.32); }
 .project-live-badge { position: absolute; z-index: 3; top: 12px; inset-inline-end: 12px; padding: 6px 9px; border: 1px solid rgba(255,255,255,.34); border-radius: 20px; background: rgba(20, 31, 37, .72); color: #fff; font: 8px "DM Mono", monospace; letter-spacing: .09em; }
 .project-card:hover .project-cover-image { transform: scale(1.035); }
 .project-art::before, .project-art::after { content: ""; position: absolute; z-index: 0; width: 215px; height: 215px; border: 1px solid rgba(255,255,255,.18); border-radius: 50%; }
@@ -305,11 +304,10 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--accent-strong);
 .project-card:hover .project-art::after { transform: scale(.9); }
 .project-card:hover .art-shape { transform: rotate(24deg) scale(1.08); }
 .project-art .art-label { z-index: 2; max-width: 85%; color: #fff; font-size: clamp(18px, 2vw, 23px); font-weight: 750; letter-spacing: -.045em; text-align: center; }
-.project-art .art-mark { position: absolute; z-index: 2; top: 15px; inset-inline-start: 16px; color: var(--accent); font: 9px "DM Mono", monospace; letter-spacing: .1em; }
 .project-card-2 .project-art { background: var(--art-two); }
-.project-card-2 .art-label, .project-card-2 .art-mark { color: var(--art-label-two); }
+.project-card-2 .art-label { color: var(--art-label-two); }
 .project-card-3 .project-art { background: var(--art-three); }
-.project-card-3 .art-label, .project-card-3 .art-mark { color: var(--art-label-three); }
+.project-card-3 .art-label { color: var(--art-label-three); }
 .project-info { flex: 1; display: flex; flex-direction: column; padding: 19px 20px 18px; }
 .project-kicker { color: var(--muted); font: 9px "DM Mono", monospace; letter-spacing: .1em; text-transform: uppercase; }
 .project-info h3 { min-height: 2.4em; margin: 9px 0; color: var(--ink); font-size: 18px; line-height: 1.2; letter-spacing: -.035em; }
