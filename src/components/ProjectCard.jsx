@@ -1,8 +1,6 @@
-import { useState } from "react";
 import { IoArrowUpOutline, IoOpenOutline } from "react-icons/io5";
 
 export default function ProjectCard({ project, index, arabic }) {
-  const [expanded, setExpanded] = useState(false);
   const title = arabic ? project.titleAr : project.title;
   const type = arabic ? project.typeAr : project.type;
   const description = arabic ? project.descriptionAr : project.description;
@@ -46,7 +44,7 @@ export default function ProjectCard({ project, index, arabic }) {
     <article
       data-aos="fade"
       data-aos-delay={index * 100}
-      className={`project-card project-card-hover project-card-${index + 1}${expanded ? " is-expanded" : ""}`}
+      className={`project-card project-card-hover project-card-${index + 1}`}
     >
       <div className="project-card-content">
         {isLive ? (
@@ -65,16 +63,7 @@ export default function ProjectCard({ project, index, arabic }) {
         <div className="project-info">
           <span className="project-kicker">{type}</span>
           <h3>{title}</h3>
-          <p id={`project-description-${index}`} className={expanded ? "" : "project-description-collapsed"}>{description}</p>
-          <button
-            className="project-read-more"
-            type="button"
-            aria-expanded={expanded}
-            aria-controls={`project-description-${index}`}
-            onClick={() => setExpanded((current) => !current)}
-          >
-            {expanded ? (arabic ? "عرض أقل" : "Show less") : (arabic ? "اقرأ المزيد" : "Read more")}
-          </button>
+          <p>{description}</p>
           <div className="tags">
             {project.stack.map((tag) => (
               <span key={tag}>{tag}</span>
