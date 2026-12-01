@@ -280,7 +280,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--accent-strong);
 .section h2, .about-band h2, .contact h2 { margin: 14px 0 0; color: var(--ink); font-size: clamp(38px, 4.8vw, 60px); font-weight: 650; line-height: 1.12; letter-spacing: -.055em; }
 .section-aside { max-width: 300px; margin: 0 0 5px; color: var(--muted); font-size: 12px; line-height: 1.8; }
 .project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: minmax(0, 1fr); gap: 18px; align-items: stretch; }
-.project-card { min-width: 0; height: 100%; overflow: hidden; display: flex; flex-direction: column; border: 1px solid var(--card-line); border-radius: 13px; background: var(--surface); transition: transform 220ms ease, box-shadow 220ms ease; }
+.project-card { min-width: 0; height: 430px; overflow: hidden; display: flex; flex-direction: column; border: 1px solid var(--card-line); border-radius: 13px; background: var(--surface); transition: transform 220ms ease, box-shadow 220ms ease; }
 .project-card:hover { transform: translateY(-4px); box-shadow: 0 18px 45px rgba(var(--shadow), .1); }
 .project-card-hover { transition: transform 140ms ease, box-shadow 140ms ease; }
 .project-card[data-aos][data-aos] { transition-property: opacity, transform, box-shadow; transition-duration: 800ms, 140ms, 140ms; transition-timing-function: ease-in-out, ease, ease; }
